@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-05",
+  "actualizado": "2026-12-08",
   "metales": [
     {
       "symbol": "XAU",
       "nombre": "Oro",
       "unidad": "USD / onza troy",
-      "precio": 3795.149902,
-      "actualizadoEn": "2026-12-05T03:41:46Z",
+      "precio": 3776.959961,
+      "actualizadoEn": "2026-12-08T07:45:54Z",
       "serie": [
         {
           "fecha": "2025-10-06",
@@ -1186,7 +1186,15 @@
         },
         {
           "fecha": "2026-12-04",
-          "precio": 3820.10009765625
+          "precio": 3783.300048828125
+        },
+        {
+          "fecha": "2026-12-07",
+          "precio": 3784.800048828125
+        },
+        {
+          "fecha": "2026-12-08",
+          "precio": 3805.10009765625
         }
       ]
     },
@@ -1194,8 +1202,8 @@
       "symbol": "XAG",
       "nombre": "Plata",
       "unidad": "USD / onza troy",
-      "precio": 46.3535,
-      "actualizadoEn": "2026-12-05T03:41:45Z",
+      "precio": 45.696999,
+      "actualizadoEn": "2026-12-08T07:45:54Z",
       "serie": [
         {
           "fecha": "2025-10-06",
@@ -2375,7 +2383,15 @@
         },
         {
           "fecha": "2026-12-04",
-          "precio": 46.5
+          "precio": 45.68299865722656
+        },
+        {
+          "fecha": "2026-12-07",
+          "precio": 44.63399887084961
+        },
+        {
+          "fecha": "2026-12-08",
+          "precio": 45.8650016784668
         }
       ]
     },
@@ -2383,8 +2399,8 @@
       "symbol": "HG",
       "nombre": "Cobre",
       "unidad": "USD / libra",
-      "precio": 5.542067,
-      "actualizadoEn": "2026-12-05T03:41:48Z",
+      "precio": 5.449837,
+      "actualizadoEn": "2026-12-08T07:45:57Z",
       "serie": [
         {
           "fecha": "2025-10-06",
@@ -3564,7 +3580,15 @@
         },
         {
           "fecha": "2026-12-04",
-          "precio": 5.676499843597412
+          "precio": 5.578000068664551
+        },
+        {
+          "fecha": "2026-12-07",
+          "precio": 5.468999862670898
+        },
+        {
+          "fecha": "2026-12-08",
+          "precio": 5.620999813079834
         }
       ]
     },
@@ -3572,8 +3596,8 @@
       "symbol": "XPT",
       "nombre": "Platino",
       "unidad": "USD / onza troy",
-      "precio": 1378.900024,
-      "actualizadoEn": "2026-12-05T03:41:49Z",
+      "precio": 1372.949951,
+      "actualizadoEn": "2026-12-08T07:45:57Z",
       "serie": [
         {
           "fecha": "2025-10-06",
@@ -4753,7 +4777,15 @@
         },
         {
           "fecha": "2026-12-04",
-          "precio": 1362.5
+          "precio": 1351.0999755859375
+        },
+        {
+          "fecha": "2026-12-07",
+          "precio": 1345
+        },
+        {
+          "fecha": "2026-12-08",
+          "precio": 1357.5999755859375
         }
       ]
     },
@@ -4761,8 +4793,8 @@
       "symbol": "XPD",
       "nombre": "Paladio",
       "unidad": "USD / onza troy",
-      "precio": 966.5,
-      "actualizadoEn": "2026-12-05T03:41:47Z",
+      "precio": 952,
+      "actualizadoEn": "2026-12-08T07:45:56Z",
       "serie": [
         {
           "fecha": "2025-10-06",
@@ -5942,7 +5974,15 @@
         },
         {
           "fecha": "2026-12-04",
-          "precio": 966.5
+          "precio": 956.2999877929688
+        },
+        {
+          "fecha": "2026-12-07",
+          "precio": 940.5999755859375
+        },
+        {
+          "fecha": "2026-12-08",
+          "precio": 952
         }
       ]
     }
