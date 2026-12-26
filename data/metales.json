@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-25",
+  "actualizado": "2026-12-26",
   "metales": [
     {
       "symbol": "XAU",
       "nombre": "Oro",
       "unidad": "USD / onza troy",
       "precio": 3636.98999,
-      "actualizadoEn": "2026-12-25T02:39:41Z",
+      "actualizadoEn": "2026-12-26T02:27:13Z",
       "serie": [
         {
           "fecha": "2025-10-06",
@@ -1251,7 +1251,7 @@
       "nombre": "Plata",
       "unidad": "USD / onza troy",
       "precio": 42.622002,
-      "actualizadoEn": "2026-12-25T02:39:40Z",
+      "actualizadoEn": "2026-12-26T02:27:12Z",
       "serie": [
         {
           "fecha": "2025-10-06",
@@ -2487,7 +2487,7 @@
         },
         {
           "fecha": "2026-12-24",
-          "precio": 42.75299835205078
+          "precio": 42.42399978637695
         }
       ]
     },
@@ -2496,7 +2496,7 @@
       "nombre": "Cobre",
       "unidad": "USD / libra",
       "precio": 5.414683,
-      "actualizadoEn": "2026-12-25T02:39:43Z",
+      "actualizadoEn": "2026-12-26T02:27:15Z",
       "serie": [
         {
           "fecha": "2025-10-06",
@@ -3732,7 +3732,7 @@
         },
         {
           "fecha": "2026-12-24",
-          "precio": 5.513500213623047
+          "precio": 5.454999923706055
         }
       ]
     },
@@ -3741,7 +3741,7 @@
       "nombre": "Platino",
       "unidad": "USD / onza troy",
       "precio": 1384.650024,
-      "actualizadoEn": "2026-12-25T02:39:44Z",
+      "actualizadoEn": "2026-12-26T02:27:16Z",
       "serie": [
         {
           "fecha": "2025-10-06",
@@ -4977,7 +4977,7 @@
         },
         {
           "fecha": "2026-12-24",
-          "precio": 1378.4000244140625
+          "precio": 1378.9000244140625
         }
       ]
     },
@@ -4986,7 +4986,7 @@
       "nombre": "Paladio",
       "unidad": "USD / onza troy",
       "precio": 928,
-      "actualizadoEn": "2026-12-25T02:39:43Z",
+      "actualizadoEn": "2026-12-26T02:27:15Z",
       "serie": [
         {
           "fecha": "2025-10-06",
@@ -6222,7 +6222,7 @@
         },
         {
           "fecha": "2026-12-24",
-          "precio": 929.5999755859375
+          "precio": 920.5999755859375
         }
       ]
     }
